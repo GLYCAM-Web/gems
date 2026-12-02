@@ -31,6 +31,8 @@ def manageIncomingString(jsonObjectString: str):
     outgoing_json_dict["name"] = amber_job.submissionName 
     outgoing_json_dict["workingDirectory"] = amber_job.simulationWorkingDirectory
     outgoing_json_dict["sbatchArgument"] = amber_job.simulationControlScriptPath
+    if "context" in input_json_dict:
+        outgoing_json_dict["context"] = input_json_dict["context"]
 
     batchcompute.batch_compute_delegation(outgoing_json_dict)
 

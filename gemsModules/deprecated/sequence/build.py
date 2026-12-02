@@ -320,6 +320,7 @@ def build3DStructure(
     # TODO  make filling this in use a class in amber/io.py
     amberSubmissionJson = (
         '{ \
+    "context":"Sequence-Build3DStructure", \
     "molecularSystemType":"Glycan", \
     "molecularModelingJobType":"Prep_and_Minimization", \
     "jobID":"'
