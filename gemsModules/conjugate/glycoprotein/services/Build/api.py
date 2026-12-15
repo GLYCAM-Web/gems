@@ -65,6 +65,10 @@ class BuildOptions(BaseModel):
     delete_unresolvable_glycosites: bool = Field(
         False, description="Delete glycans in samples exceeding overlap threshold to produce structures with no overlaps"
     )
+    enumerate_alternative_omega_conformers: bool = Field(
+        False,
+        description="Search for conformations with alternative omega for a(1-6) linkages in the oligosaccharide"
+    )
     
     
 class Build_Inputs(BaseModel):

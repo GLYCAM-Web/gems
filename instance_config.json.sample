@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14T07:17:41",
+  "hosts": [
+    {
+      "name": "local-standalone",
+      "address": "localhost",
+      "is_localhost": "True",
+      "execution_environments": [
+        "Standalone"
+      ],
+      "entities_available": [
+        "AD",
+        "BC",
+        "CB",
+        "GM",
+        "GP",
+        "MD",
+        "PDB"
+      ]
+    }
+  ],
+  "filesystem_paths": {
+    "AD": "GEMS_UserSpace/AD",
+    "BC": "GEMS_UserSpace/BC",
+    "CB": "GEMS_UserSpace/CB",
+    "GM": "GEMS_UserSpace/GM",
+    "GP": "GEMS_UserSpace/GP",
+    "MD": "GEMS_UserSpace/MD",
+    "PDB": "GEMS_UserSpace/PDB"
+  },
+  "secure_inputs_paths": {
+    "AD": "GEMS_UserSpace/AD/inputs",
+    "CB": "GEMS_UserSpace/CB/inputs",
+    "GM": "GEMS_UserSpace/GM/inputs",
+    "GP": "GEMS_UserSpace/GP/inputs",
+    "MD": "GEMS_UserSpace/MD/inputs",
+    "PDB": "GEMS_UserSpace/PDB/inputs"
+  }
+}

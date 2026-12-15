@@ -25,6 +25,7 @@ def execute(input_file_string, inputs, options) -> Path:
         f.write(f"useInitialGlycositeResidueConformation:{str(options.use_initial_glycosite_residue_conformation).lower()}\n")
         f.write(f"moveOverlappingSidechains:{str(options.move_overlapping_sidechains).lower()}\n")
         f.write(f"deleteUnresolvableGlycosites:{str(options.delete_unresolvable_glycosites).lower()}\n")
+        f.write(f"enumerateOmegaConformers:{str(options.enumerate_alternative_omega_conformers).lower()}\n")
         f.write("\n")
         
         f.write("ProteinResidue, GlycanName:\n")
@@ -67,6 +68,8 @@ def parse_input_file(file_path: Path):
                 b_options.use_initial_glycosite_residue_conformation = value.strip().lower() == "true"
             elif key == "moveOverlappingSidechains":
                 b_options.move_overlapping_sidechains = value.strip().lower() == "true"
+            elif key == "enumerateOmegaConformers":
+                b_options.enumerate_alternative_omega_conformers = value.strip().lower() == "true"
             elif key == "ProteinResidue, GlycanName":
                 in_mappings = True
             continue
